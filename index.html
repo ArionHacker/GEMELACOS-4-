@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analizador de GEMELACOS</title>
+   
+</head>
+<link rel="stylesheet" href="index.css">
+<body>
+    <div class="container">
+        <h1>Introducir Nombre de GEMELACOS</h1>
+        
+        <input type="text" id="nombreInput" placeholder="Escribe un nombre aquí...">
+        <button onclick="analizarNombre()">Haz Click</button>
+
+        <div id="resultado">
+            RESULTADO.
+        </div>
+    </div>
+
+    <script>
+        // JAVASCRIPT: LÓGICA (Equivalente al switch de C#)
+        function analizarNombre() {
+            // 1. Obtener el valor del input y normalizarlo (para ignorar mayúsculas/minúsculas)
+            let nombre = document.getElementById("nombreInput").value.trim();
+            let nombreNormalizado = nombre.charAt(0).toUpperCase() + nombre.slice(1).toLowerCase(); // Solo la primera en mayúscula
+
+            let resultadoMensaje;
+
+            // 2. Ejecutar la lógica de comparación
+            switch (nombreNormalizado) {
+                case "Luisda":
+                case "Marco":
+                case "Aaron":
+                    resultadoMensaje = "No pija";
+                    break;
+
+               
+                case "Juan":
+                case "Jorge":
+                case "Ruben":
+                case "Saul":
+                    resultadoMensaje = "Pija";
+                    break;
+                
+                case "Teolk":
+                    resultadoMensaje = "Es to feo";
+                    break;
+
+                case "Manzi":
+                    resultadoMensaje = "Vaya pedazo de pipa machooooo no va a pijar NUNCA";
+                    break;
+                case "Pascu":
+                    resultadoMensaje = "Vaya pedazo de retraso me lleva el colega, pero cae bien el tio aun que no vaya a pijar en su puta vida.";
+                    break;
+                  case "Ibai":
+                    resultadoMensaje = "Es golfo, pija.";
+                    break;
+                    case "Joseja":
+                    resultadoMensaje = "Sin palabras, si pija es con un tio jeje.";
+                    break;
+                    case "Mario":
+                    resultadoMensaje = "No pija el boloncho";
+                    break;
+                    case "Nekkane":
+                    resultadoMensaje = "IBAIIIIIIIIIIII, DAME UN CALO NENEEEEE";
+                    break;
+                    case "Fatima":
+                    resultadoMensaje = "Pija solo con Asier";
+                    break;
+                    case "Tammy":
+                    resultadoMensaje = "Pija CON TODO SANVI Y ES UN MONO COMO VINI";
+                    break;
+                     case "Valeria":
+                    resultadoMensaje = "Vaya queso macho";
+                    break;
+                    case "Makumba":
+                    resultadoMensaje = "ERROR 404";
+                    break;
+                    case "Noa":
+                    resultadoMensaje = "CR7,MESSI,RONALDINHO NO SUPERAN ESA DELANTERA";
+                    break;
+                    case "Lucas Ramos":
+                    resultadoMensaje = "PIPA";
+                    break;
+                    case "Axel":
+                    resultadoMensaje = "GITANO RECHULON";
+                    break;
+                    case "Miguelin":
+                    resultadoMensaje = "No se calla macho";
+                    break;
+                    case "Candelon":
+                    resultadoMensaje = "VAYA TORA DIOS";
+                    break;
+                    case "Oscar":
+                    resultadoMensaje = "Golfo";
+                    break;
+                    case "Miguelin":
+                    resultadoMensaje = "No se calla macho";
+                    break;
+                    case "Ruben":
+                    resultadoMensaje = "VAYA CABEZA OSTIA";
+                    break;
+                    
+
+
+
+                 case "Seva":
+                    resultadoMensaje = "No va a pijar nunca , no le pillaron en el iraklis B, es gaytore, esta toraco(100), su hermana y madre son lesbianas(Ya me joderia)";
+                    break;
+                
+                case "Luis":
+                    resultadoMensaje = "Que vas a pijar tu pipa";
+                    break;
+
+                case "Alex":
+                    resultadoMensaje = "Si pijas (Poli)";
+                    break;
+
+                case "Cesar":
+                    resultadoMensaje = "Si pijas, en Perú";
+                    break;
+                
+                case "Ivan":
+                    resultadoMensaje = "Llegara tu hora lil bro";
+                    break;
+
+                case "Andres":
+                case "Requena":
+                case "Alvaro":
+                    resultadoMensaje = "Pijas bro tranqui";
+                    break;
+
+                case "Asier":
+                    resultadoMensaje = "Prefiero no pijar";
+                    break;
+
+                default:
+                    resultadoMensaje = "Nombre no encontrado en la lista.";
+                    break;
+            }
+
+            // 3. Mostrar el resultado en el div
+            document.getElementById("resultado").textContent = nombre + ": " + resultadoMensaje;
+        }
+    </script>
+</body>
+</html>
